@@ -1,0 +1,7 @@
+fastapi>=0.104.0
+uvicorn>=0.24.0
+pydantic>=2.4.0
+modelscope>=1.10.0
+
+# 注：`serve.py` 里用到的 `torch` / `transformers` / `vllm` 由镜像 `vllm` 提供，
+# 通常不建议在此处再通过 pip 安装/升级（容易与镜像内版本冲突或触发大体积下载）。
